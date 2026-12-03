@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊批量上架表格生成 v1.3"
+  short_description: "调用 Listing 文案 Skill，按 SKU 写入当前店铺 XLSM，并完成批量上架校验"
+  default_prompt: "使用 $amazon-bulk-listing，读取我刚从当前亚马逊店铺下载的空白模板；调用 $amazon-listing-copy 为每个 SKU 生成标题、五点、描述和后台搜索词，动态写入模板并输出文案审计和字段检查报告。"

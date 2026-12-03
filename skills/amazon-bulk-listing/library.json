@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "version": "1.3",
+  "module": "产品上架",
+  "category": "批量表格生成",
+  "product": "亚马逊多品类商品",
+  "purpose": "基于当前店铺空白模板、逐SKU Listing文案和产品资料生成资料完整的批量上架表格，并回读亚马逊处理报告",
+  "status": "active",
+  "inputs": ["当前店铺刚下载的空白XLSM模板", "产品资料档案", "品类配置", "SKU与变体信息", "商品图片本地文件夹", "大盘报告或amazon-listing-copy逐SKU文案结果", "可选SKU导出表"],
+  "outputs": ["含逐SKU文案的可上传XLSM", "文案映射与审计报告", "字段完成与缺失报告", "SKU与图片核对表", "上传说明", "处理报告按SKU回读结果", "待审核与失败分流清单"],
+  "checks": ["店铺模板指纹", "动态字段与下拉映射", "逐SKU四项文案完整性和长度", "missing_facts阻断", "FBM渠道、库存100和Migrated Template", "父子变体和SKU唯一", "本地图片格式、数量、序号和SKU映射", "图片上传后的公开HTTPS地址", "商品事实与文案约束", "价格库存配送和GTIN字段", "XLSM/文本处理报告按SKU回读", "SUCCESS与SUCCESS (OTHER ERROR)分流", "100521审核状态识别"],
+  "engine": "template-driven-local-processor with optional read-only SP-API checks",
+  "updated_at": "2026-10-24"
+}
