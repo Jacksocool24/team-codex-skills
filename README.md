@@ -4,6 +4,7 @@ Shared Codex skills for Amazon operations and product image workflows.
 
 ## Included skills
 
+- [amazon-listing-copy](skills/amazon-listing-copy/README.md) — 根据关键词报告和商品事实撰写四项 Listing 文案，在 AMZ 工作台校验和回填。
 - [amazon-bulk-listing](skills/amazon-bulk-listing/README.md) — 亚马逊批量上架表格生成 v1.3，支持 SKU 文案映射、图片检查和处理报告核对。
 - `product-inspiration-search`: collect and review Pinterest inspiration with source records.
 - `product-reference-images`: generate product visual reference images from themes and references.

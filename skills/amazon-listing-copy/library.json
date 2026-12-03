@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "module": "产品上架",
+  "category": "商品文案",
+  "purpose": "依据大盘报告和已确认商品事实生成标题、五点、描述和后台搜索词",
+  "status": "active",
+  "inputs": ["大盘报告", "目标草稿或SKU", "已确认商品事实"],
+  "outputs": ["四项文案", "关键词布局与依据", "工作台待审核方案"],
+  "checks": ["事实与关键词依据", "字段长度和格式", "草稿版本一致性", "回填前人工审核"],
+  "engine": "AMZ listing copy service",
+  "updated_at": "2026-10-22"
+}
